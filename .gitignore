@@ -10,3 +10,4 @@ bench_gap_run.log
 *.wav
 voices/
 fillers/
+clone_tests/
